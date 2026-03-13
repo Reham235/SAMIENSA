@@ -56,13 +56,16 @@ npm run build:win
 - ✅ النسخ الاحتياطي التلقائي والمجدول
 - ✅ إعدادات شاملة (صالون، طابعة، نسخ احتياطي)
 - ✅ لوحة معلومات بالإحصائيات
-
-### 🚧 قيد التطوير
-
-- 🚧 نظام الفواتير الكامل مع الطباعة
-- 🚧 نظام الطابور (Queue)
-- 🚧 نظام المواعيد (Appointments)
-- 🚧 التقارير التفصيلية
+- ✅ نظام الفواتير الكامل مع الطباعة الحرارية
+- ✅ سجل الفواتير مع البحث والفلترة وإعادة الطباعة
+- ✅ نظام الطابور مع الإحصائيات والتحديث التلقائي
+- ✅ نظام المواعيد مع تقويم تفاعلي RTL
+- ✅ التقارير الشاملة (خدمات، مشروبات، منتجات، موظفون، أرباح، موردون)
+- ✅ إدارة الموظفين مع حساب النسب
+- ✅ نظام المصروفات مع ميزانية شهرية
+- ✅ فواتير الجملة وإدارة عملاء الجملة
+- ✅ إدارة الموردين وأوامر الشراء
+- ✅ نظام صلاحيات المستخدمين (مدير / كاشير)
 
 ## البنية التحتية
 
@@ -77,11 +80,27 @@ doctor-salon/
 │   ├── main.jsx           # React entry point
 │   ├── App.jsx            # Main component
 │   ├── i18n.js            # Translations
-│   ├── components/        # UI components
+│   ├── components/        # UI components (Layout, DayClose, PrintPreview...)
+│   ├── context/           # Auth, Theme, InvoiceDraft contexts
+│   ├── hooks/             # Custom hooks
 │   ├── pages/             # Application pages
-│   ├── services/          # Business logic
+│   │   ├── Auth/          # Login, Setup, DevPassword screens
+│   │   ├── Dashboard/     # Statistics dashboard
+│   │   ├── Invoice/       # Create & history
+│   │   ├── Services/      # Haircut services
+│   │   ├── Products/      # Inventory & products
+│   │   ├── Customers/     # Customer management
+│   │   ├── Queue/         # Queue management
+│   │   ├── Appointments/  # Calendar & appointments
+│   │   ├── Employees/     # Employee management
+│   │   ├── Expenses/      # Expense tracking
+│   │   ├── Reports/       # Financial reports
+│   │   ├── Suppliers/     # Suppliers & purchase orders
+│   │   ├── Wholesale/     # Wholesale invoices & clients
+│   │   └── Settings/      # App settings
+│   ├── services/          # Business logic services
 │   └── styles/            # CSS styles
-└── locales/               # Translation files
+└── locales/               # Translation files (ar/en)
 ```
 
 ## الاستخدام
